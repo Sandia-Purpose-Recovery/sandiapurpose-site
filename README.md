@@ -19,7 +19,7 @@ Serve `public/` with a static HTTP server. Foundation background video is option
 
 ## Donation handling
 
-Giving opens the Foundation's PayPal Giving Fund charity page. The site explains that PayPal Giving Fund receives the donation and handles eligible delivery under its policies. A public link is not evidence of completed charity enrollment or payout setup. The Foundation site does not process payment details.
+Giving opens the Foundation's Givebutter campaign at https://givebutter.com/HelpusHelpLetsDoBetter. The PayPal Giving Fund option is temporarily hidden until its setup is resolved. The Foundation site does not process payment details.
 
 ## Deployment
 
